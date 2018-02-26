@@ -1,3 +1,4 @@
+```
 app_name=ConsensusHK | Blockchain Tech Community
 domain=consensushk.com / consensus.hk
 https=true
@@ -16,3 +17,4 @@ upload_bucket=[BUCKET_NAME]
 upload_aliyun_internal=false
 upload_aliyun_area=cn-hongkong
 upload_url=https://[BUCKET_NAME].oss-cn-hongkong.aliyuncs.com
+```
