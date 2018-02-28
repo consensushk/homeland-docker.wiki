@@ -4,6 +4,8 @@ domain=consensushk.com
 https=true
 default_locale=zh-TW
 auto_locale=false
+github_token=[oauth-clientid]
+github_secret=[oauth-secret]
 ## split with comma (,)
 admin_emails=admin@admin.com
 
